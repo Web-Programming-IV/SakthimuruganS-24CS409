@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+.env
+.env.*
+!**/.env.example
+backend/.venv/
+backend/__pycache__/
+backend/*.db
+backend/.env
+.github/modernize/.runtime/
+.DS_Store
